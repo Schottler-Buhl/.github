@@ -1,73 +1,37 @@
-<h1 align="center">Schottler &amp; Buhl</h1>
+# Schottler & Buhl
 
-<p align="center">
-  <strong>Custom software from Kaiserslautern, Germany.</strong><br>
-  Web applications, APIs and AI — built like furniture: to measure, patiently joined, made to last.
-</p>
+<a href="https://schottler-buhl.de"><img alt="Website" src="https://img.shields.io/badge/website-schottler--buhl.de-c66a45?style=flat-square&labelColor=2b2724"></a>
+<img alt="Based in Kaiserslautern, Germany" src="https://img.shields.io/badge/based%20in-Kaiserslautern%2C%20Germany-c66a45?style=flat-square&labelColor=2b2724">
+<img alt="EU hosting, GDPR" src="https://img.shields.io/badge/data-EU%20hosting%20%C2%B7%20GDPR-c66a45?style=flat-square&labelColor=2b2724">
+<img alt="Taking on projects" src="https://img.shields.io/badge/status-taking%20on%20projects-c66a45?style=flat-square&labelColor=2b2724">
 
-<p align="center">
-  <a href="https://schottler-buhl.de"><img alt="Website" src="https://img.shields.io/badge/website-schottler--buhl.de-111111?style=flat-square"></a>
-  <img alt="Location" src="https://img.shields.io/badge/based%20in-Kaiserslautern%20%F0%9F%87%A9%F0%9F%87%AA-informational?style=flat-square">
-  <img alt="Hosting" src="https://img.shields.io/badge/data-EU%20hosting%20%C2%B7%20GDPR-success?style=flat-square">
-  <img alt="Status" src="https://img.shields.io/badge/status-taking%20on%20projects-brightgreen?style=flat-square">
-</p>
+We're a small software company in Kaiserslautern, Germany. We build web applications, integrations and AI tools for businesses, mostly for mid-sized companies in our region, and we take care of them after launch.
 
----
+Most of our code runs inside our clients' companies, so you'll only find a small part of our work here.
 
-## About
+## What we do
 
-We are a software studio. We start with the idea, not the technology — and we build what holds, not what shines. From a complex ERP system to a lean website: one team, from the database schema to the last pixel.
+- **Web applications**: customer portals, planning tools that replace spreadsheets, dashboards
+- **Integrations and APIs**: connecting shops, ERP systems and accounting, or putting a clean API in front of an older system
+- **Maintenance**: keeping existing software up to date and speeding up what has become slow
+- **AI**: transcription, search and assistants, used where they save real work. Models run in the EU or on your own servers, and your data isn't used for training.
 
-> **Note**
-> Public repos here are a slice of the work. Most of what we build lives inside our clients' companies.
+Day to day we mostly work with C#/.NET, TypeScript and PostgreSQL. We host in Germany or the EU.
 
-## What we build
+## Recent work
 
-| | Service | In practice |
-| :--- | :--- | :--- |
-| 🪟 | **Web applications** | Client portals, planning tools instead of spreadsheets, live dashboards |
-| 🔗 | **APIs &amp; integration** | Shop ↔ ERP in sync, receipts straight into accounting, a clean API for the legacy system |
-| 🔧 | **Maintenance &amp; care** | Updates before they get urgent, slow reports made fast, small requests shipped monthly |
-| 💡 | **Consulting &amp; concept** | Architecture reviews, a tech stack reasoned rather than guessed, honest effort estimates |
+| Project | What it does |
+| :--- | :--- |
+| **Lager-Pilot** | Warehouse and order management, from goods received to the picking list |
+| **Timeline** | Time tracking that handles breaks, shifts and surcharges by your own rules |
+| **[FlowKlar](https://flowklar.de)** | Workflows, forms and company knowledge in one system, on-premise |
+| **Loqui-Note** | Live transcription for meetings and customer calls, on your own infrastructure |
+| **[VocMoc](https://www.vocmoc.de)** | Digital exams for schools that keep running when the Wi-Fi doesn't |
 
-## AI, where it earns its place
+## How we work
 
-Not every task needs a language model. We know what the models can really do — and build AI in exactly where it genuinely helps.
+First we learn how your business runs. Then we agree on scope and a plan you can budget for. We build in short iterations, so you see progress every week. After launch we're still around for questions, training and maintenance.
 
-- [x] Models running in the EU, servers in Germany
-- [x] GDPR-compliant from the ground up
-- [x] Your data stays yours — no training on it
-- [ ] Hype
+## Contact
 
-## Stack
-
-```jsonc
-{
-  "languages":  ["TypeScript", "C#/.NET", "Python", "Rust"],
-  "frontend":   ["React", "Astro", "Tailwind CSS"],
-  "backend":    ["Node.js", "PostgreSQL", "GraphQL", "Qdrant"],
-  "infra":      ["Docker", "Kubernetes", "Terraform", "GitHub Actions"],
-  "hosting":    ["Hetzner", "Azure", "AWS"] // EU regions, by default
-}
-```
-
-<details>
-<summary>How we work — four steps</summary>
-
-1. **Understand** — we listen and learn your business before we talk technology.
-2. **Design** — scope, architecture and a roadmap you can actually plan against.
-3. **Build** — short iterations, visible results, progress every week.
-4. **Accompany** — handover, training, optional maintenance contract. We don't disappear.
-
-</details>
-
-## Get in touch
-
-Got a project in mind? Tell us about it — we answer quickly and honestly about how we can help.
-
-- 🌐 **[schottler-buhl.de](https://schottler-buhl.de)**
-- ✉️ [hallo@schottler-buhl.de](mailto:hallo@schottler-buhl.de)
-- 📞 +49 6372 6242054 · Mon – Thu, 9 am – 5 pm
-- 🐙 [github.com/Schottler-Buhl](https://github.com/Schottler-Buhl)
-
-<p align="center"><sub>Made in Kaiserslautern.</sub></p>
+[schottler-buhl.de](https://schottler-buhl.de) · [hallo@schottler-buhl.de](mailto:hallo@schottler-buhl.de) · +49 6372 6242054 (Mon–Thu, 9 am–5 pm)
